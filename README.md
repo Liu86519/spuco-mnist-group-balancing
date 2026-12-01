@@ -12,10 +12,11 @@ Coding assignment for the BigML research application at UCLA. The notebook imple
 
 - **Part 1** runs the pipeline with the settings of the SpuCo quickstart: `ERM`, `Cluster` (K-means on the logits, 2 clusters per class), `GroupBalanceBatchERM`, `Evaluator`.
 - **Part 2** inspects the inferred groups against the true background colours, clusters the softmax outputs instead of the logits with the number of clusters chosen by the silhouette score, and compares both groupings under two retraining recipes with 3 seeds each.
+- **Part 3** adds a random shift of up to 2 pixels to the training images of the retraining stage and compares it with the same recipe without the shift, 3 seeds each.
 
 ## Running it
 
-Open the notebook in Colab with a T4 GPU and run all cells; it takes about 20 minutes. The only dependency beyond the Colab defaults is `spuco==2.0.3`.
+Open the notebook in Colab with a T4 GPU and run all cells; it takes about 30 minutes. The only dependency beyond the Colab defaults is `spuco==2.0.3`.
 
 ## References
 
